@@ -1,0 +1,1 @@
+### © Universidad Politécnica Salesiana del Ecuador, Jonathan Barrionuevo, Carolina Sánchez - Proyecto Integrador P57
