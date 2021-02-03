@@ -177,7 +177,7 @@ desarrollo del sistema informático</td>
 </tr>
 <tr>
 <td colspan="3">TOTAL, COSTOS INDIRECTOS</td>
-<td>$670</td>
+<td>$800</td>
 </tr>
 </table>
 <table>
